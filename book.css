@@ -1,0 +1,214 @@
+.book{
+    margin: 0;
+    padding: 0;
+    height: 70vh;
+    width: 60vh;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+#book{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    transition: transform 0.5s;
+}
+
+.paper{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    perspective: 1500px;
+}
+
+.front,
+.back{
+    background-color: pink;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transform-origin: left;
+    transition: transform 0.5s;
+}
+
+.front{
+    z-index: 1;
+    backface-visibility: hidden;
+}
+.back{
+    z-index: 0;
+}
+
+.front_content,
+.back_content{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back_content{
+    transform: rotateY(180deg);
+}
+
+.container_book button{
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.5s;
+}
+
+.container_book button:focus{
+    outline: none;
+}
+
+.container_book button:hover{
+    color: #007bff;
+}
+
+.container_book i{
+    font-size: 50px;
+    color: gray;
+}
+
+
+#p1 {
+    z-index: 3;
+}
+#f1 h1{
+    font-family: 'Pacifico', cursive;
+    font-style: italic;
+    font-weight: 550;
+    color: red;
+}
+#p2 {
+    z-index: 2;
+}
+#p3 {
+    z-index: 1;
+}
+
+.flipped .front,
+.flipped .back {
+    transform: rotateY(-180deg);
+
+}
+
+
+.noidungthu{
+    height: 90%;
+
+    margin: 10px;
+    border-radius: 20px;
+    font-family: 'Great Vibes', cursive;
+    font-style: italic;
+    font-size: 2rem;
+    padding: 10px;
+    color: red;
+}
+
+.noidungthu h2{
+    margin: 15px;
+    padding: 0;
+}
+
+#img_lam{
+    border-radius: 50%;
+    border: 5px solid white;
+}
+#img_lam img{
+    border-radius: 50%;
+}
+
+.choice{
+    height: 90%;
+    margin: 10px;
+    border-radius: 20px;
+    font-family: sans-serif;
+    font-style: italic;
+    font-size: 2rem;
+    padding: 10px;
+    color: red;
+}
+
+.choice_option{
+    background-color: red;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.choice_option button{
+    font-style:italic;
+    font-weight: 500;
+}
+.container_book{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+
+
+
+
+
+.choice {
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+
+}
+
+.choice h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    color: red;
+    margin-bottom: 30px;
+}
+
+.choice_option {
+    display: inline-block;
+    margin: 10px;
+}
+
+.choice_option button {
+    font-size: 18px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+}
+
+#yes_btn {
+    background-color: #ff7f7f;
+    color: white;
+}
+
+#yes_btn:hover {
+    background-color: #ff4d4d;
+    transform: scale(1.05);
+}
+
+#no button {
+    background-color: #ccc;
+    color: #333;
+}
+
+#no button:hover {
+    background-color: #bbb;
+    transform: scale(1.05);
+}
